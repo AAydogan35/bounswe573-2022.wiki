@@ -37,3 +37,26 @@ Learned git branching. I've created a new branch for the new tutorial's files an
 - ## Requirements Specificaiton - Elicitation and SRS preperation
 
 Completed research on learning platforms, forums, note taking systems, study systems like Pomodoro etc. 
+
+**Requrement Elicitation Questions**
+Business Side
+1. Why do you need such a platform?
+2. What specific problem does this platform solve for you?
+3. What are your expectations from this platform? 
+4. Who will use this platform? 
+5. How will you distribute this platform? 
+6. For what ages is this platform appropriate for? 
+7. Will there be functionalities for study timing techniques like Pomodoro?
+8. Will there be functionalities for study techniques like Feynman techniqu or Leitner system?
+9. Will there be functionalities for note taking systems like Cornell, mind mapping etc.?
+10. Will there be teaching, if so is it going to be teacher centric or user centric?
+11. Will there be structures for styles like cooperative learning or project based learning?
+12. Will it support all types of materials from images, videos to text documents about a topic? 
+13. Will there be roles in this platform? If so what roles? (Users, instructors, admins etc.) 
+14. How will the interaction between users and instructors take place? 
+15. Will there be question & answer sections? 
+16. Can anyone teach here? What are the requirements? 
+17. Can everbody access to every material and learn every topic being instructed?
+18. Will there be examination function? 
+19. Will there be necessity to create a curriculum or is it up to topic admins to set the learning environments and paths to learn?
+20. If there will be a cooperative study space for learners (like opinion or work sharing), how will it work -can anyone share anything there-?
