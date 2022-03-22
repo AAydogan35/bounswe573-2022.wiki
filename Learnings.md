@@ -39,7 +39,7 @@ Learned git branching. I've created a new branch for the new tutorial's files an
 Completed research on learning platforms, forums, note taking systems, study systems like Pomodoro etc. 
 
 **Requrement Elicitation Questions**
-Business Side
+
 1. Why do you need such a platform?
 2. What specific problem does this platform solve for you?
 3. What are your expectations from this platform? 
@@ -53,10 +53,19 @@ Business Side
 11. Will there be structures for styles like cooperative learning or project based learning?
 12. Will it support all types of materials from images, videos to text documents about a topic? 
 13. Will there be roles in this platform? If so what roles? (Users, instructors, admins etc.) 
-14. How will the interaction between users and instructors take place? 
+> If so; what are the roles and privilages of an instructor? 
+> what are the roles and privilages of an admin?
+> what are the roles and privilages of a user?
+14. How will the interaction between users and instructors take place? (projects, workshops, live sessions etc.) ?
 15. Will there be question & answer sections? 
 16. Can anyone teach here? What are the requirements? 
 17. Can everbody access to every material and learn every topic being instructed?
 18. Will there be examination function? 
 19. Will there be necessity to create a curriculum or is it up to topic admins to set the learning environments and paths to learn?
 20. If there will be a cooperative study space for learners (like opinion or work sharing), how will it work -can anyone share anything there-?
+21. What will be displayed on the main page?
+22. Will there be categories for learning under subpages? (i.e. Math > Linear Algebra > Vectors & Matrixes > Arithmetic Operations)
+23. How will the users access to these topics? (Category display, search box) ? 
+24. Will there be user profiles? 
+25. Will there be user seniority system? 
+26. Will there be question answer dynamics like selecting best answer, upvotes down votes etc.?
