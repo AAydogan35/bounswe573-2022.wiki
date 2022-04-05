@@ -69,3 +69,22 @@ Completed research on learning platforms, forums, note taking systems, study sys
 24. Will there be user profiles? 
 25. Will there be user seniority system? 
 26. Will there be question answer dynamics like selecting best answer, upvotes down votes etc.?
+
+
+- # Fourth Week
+
+- ## Learning Django
+Finishing freecodecamp's tutorial, followed Djangogirls tutorial and finished it. Deployed the sample application on the pythonanwhere and updated repository at the same time. 
+
+- ## Creating Mockups
+
+After requirements elicitation deciding on the requirements, designed a mockup with a scenario and discussed the good and lacking details on it. 
+
+- # Fifth Week 
+
+Milestone report: Deliverables and milestone report is being developed. Some of the deliverables are lacking such as; project plan and diagrams are not completed. 
+
+- ## Learning Django
+
+Practicing and learning is still in progress. Main functionalities and basic applications are more clear then the prior weeks. Will be able to create very basic but important parts of the project. Further capabilities has to be acquired in order to develop functionalities in the next semester's requirements. 
+
